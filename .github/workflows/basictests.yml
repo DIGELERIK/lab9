@@ -3,17 +3,17 @@ name: Basic Tests
 on:
   push:
     branches:
-      -main
+      - main
 
 jobs:
   lab9-basic-tests:
     runs-on: ubuntu-latest
     steps:
-      -name: Checkout repository
-       uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      -name: Run validation tests
-       run: |
-         python3 validate-data.py "John Doe" "0871234567"
-         python3 validate-data.py "Alexander Hamilton" "0871234567"
-         python3 validate-data.py "John Doe" "087123456789"
+      - name: Run validation tests
+        run: |
+          python3 validate-data.py "John Doe" "0871234567"
+          python3 validate-data.py "Alexander Hamilton" "0871234567"
+          python3 validate-data.py "John Doe" "087123456789"
