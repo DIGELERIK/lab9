@@ -1,0 +1,91 @@
+  501  ls
+  502  cd DevOps/
+  503  ls
+  504  mkdir week9
+  505  cd week
+  506  cd week9
+  507  ls
+  508  clear
+  509  gh auth status
+  510  gh repo crate lab9 --public --clone
+  511  gh repo create lab9 --public --clone
+  512  gh label create "EPIC" --description "Epic issue for tracking lab progress"
+  513  ls'
+  514  ls
+  515  cd lab9/
+  516  ls
+  517  gh label create "EPIC" --description "Epic issue for tracking lab progress"
+  518  gh issue crate --title "do lab9" --label "EPIC" --body "Master tracking issue for lab9"
+  519  clear
+  520  gh issue create --title "do lab9" --label "EPIC" --body "Master tracking issue for lab9"
+  521  gh issue create --title "create validate-data script" --label "enhancement" --assignee "@me" --body "Create bash script to validate name and mobile number len"
+  522  clear
+  523  nano validate-data.sh
+  524  ls
+  525  clear
+  526  nano validate-data.py
+  527  ls'
+  528  ;s
+  529  ls
+  530  clear
+  531  ls
+
+
+
+  532  ls
+  533  clear
+  534  nano validate-data.py
+  535  ls
+  536  python3 validate-data.py "John Doe" "0871234567"
+  537  python3 validate-data.py "Alexander Hamilton" "0871234567"
+  538  python3 validate-data.py "John Doe" "087123456789"
+  539  cat validate-data.py 
+  540  clear
+  541  gh issue create --title "create yaml test script" --label "enhancement" --asignee "@me" --body "Create GitHub actions workflow basictests.yml"
+  542  clear
+  543  gh issue create --title "create yaml test script" --label "enhancement" --assignee "@me" --body "Create GitHub actions workflow basictests.yml"
+  544  mkdir -p .github/workflows
+  545  ;s
+  546  ls
+  547  ls -a
+  548  cd .github/workflows
+  549  ls
+  550  nano basictests.yml
+  551  ls
+  552  cat basictests.yml 
+  553  clear
+  554  cd ..
+  555  git branch -M main
+  556  git branch
+  557  git status
+  558  git add .
+  559  git commit -m "Add validation script and yml"
+  560  git push -u origin main
+  561  cd .github/workflows
+  562  nano basictests.yml 
+  563  cat basictests.yml 
+  564  cd ..
+  565  cd..
+  566  cd ..
+  567  clear
+  568  git add .github/workflows/basictests.yml 
+  569  git commit -m "Fix yaml file"
+  570  git push origin main
+  571  clear
+  572  gh issue create --title "create lab9 project view" --label "enhancement" --assignee "@me" --body "Create lab9 project with table view LABEL, TITLE, ASSIGNEE"
+  573  clear
+  574  gh issue create --title "create test branch" --label "enhancement" --assignee "@me" --body "Create test branch, increase masx name length, trigger workflow on test branch"
+  575  git checkout -b test
+  576  nano validate-data.py 
+  577  git add validate-data.py 
+  578  git commit -m "Update max name len to 20"
+  579  git push -u origin test
+  580  cd .github/workflows/
+  581  nano basictests.yml 
+  582  cat basictests.yml 
+  583  cd ..
+  584  git add .github/workflows/basictests.yml
+  585  git commit -m "Fix so workflow triggers on test branch"
+  586  git push origin test
+  587  clear
+  588  history > history.txt
